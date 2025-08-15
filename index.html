@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Свадебное приглашение — Григорий и Полина</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+    body { margin: 0; font-family: 'Open Sans', sans-serif; background-color: #ffffff; color: #333; scroll-behavior: smooth; }
+    header { position: relative; height: 100vh; overflow: hidden; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+    header::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('IMAGE_2025.jpg') center/cover no-repeat; filter: blur(5px) brightness(0.6); transform: scale(1.1); animation: zoomIn 6s ease forwards; }
+    header .content { position: relative; z-index: 1; animation: fadeInUp 2s ease forwards; }
+    header h3 { font-size: 1.5rem; margin-bottom: 10px; color: #a8d5ba; text-shadow: 1px 1px 3px rgba(0,0,0,0.6); }
+    header h1 { font-family: 'Great Vibes', cursive; font-size: 3.5rem; margin: 0; text-shadow: 2px 2px 5px rgba(0,0,0,0.6); }
+    header p { font-size: 1.2rem; margin-top: 10px; text-shadow: 1px 1px 3px rgba(0,0,0,0.6); }
+
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    .card { background: white; border-left: 6px solid #006644; padding: 20px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); animation: fadeIn 1.5s ease forwards; }
+    .card h2 { margin-top: 0; color: #006644; }
+    .card p { margin: 5px 0; }
+
+    .map { text-align: center; }
+    .map img { max-width: 100%; border: 4px solid #d4af37; border-radius: 8px; }
+
+    @keyframes zoomIn { from { transform: scale(1.2); } to { transform: scale(1.1); } }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="content">
+        <h3>Мы вас приглашаем</h3>
+        <h1>Григорий и Полина</h1>
+        <p>15 октября 2025</p>
+    </div>
+</header>
+
+<section>
+    <div class="card">
+        <h2>ЗАГС</h2>
+        <p><strong>Время:</strong> 14:00</p>
+        <p><strong>Адрес:</strong> ул. Бабушкина, 10</p>
+    </div>
+
+    <div class="card">
+        <h2>Банкет</h2>
+        <p><strong>Время:</strong> 17:00</p>
+        <p><strong>Место:</strong> ресторан "Пентхаус"</p>
+        <p><strong>Адрес:</strong> ул. Первомайская, 62</p>
+    </div>
+</section>
+
+<section class="map">
+    <h2 style="color:#006644;">Как нас найти</h2>
+    <img src="map.jpg" alt="Карта">
+</section>
+
+</body>
+</html>
